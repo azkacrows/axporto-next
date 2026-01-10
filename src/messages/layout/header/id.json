@@ -1,0 +1,27 @@
+{
+    "navBar": {
+        "works": {
+            "label": "Portfolio",
+            "children": [
+                {
+                    "label": "Pengalaman",
+                    "describe": "Sorotan karier dan pencapaian utama"
+                },
+                {
+                    "label": "Karya",
+                    "describe": "Koleksi Karya dan studi kasus yang menampilkan keterampilan saya"
+                },
+                {
+                    "label": "Sertifikasi",
+                    "describe": "Daftar sertifikasi yang menunjukkan komitmen saya untuk terus berkembang"
+                }
+            ]
+        },
+        "blog": {
+            "label": "Blog"
+        },
+        "contact": {
+            "label": "Hubungi Saya"
+        }
+    }
+}

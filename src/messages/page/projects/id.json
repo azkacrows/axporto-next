@@ -1,0 +1,12 @@
+{
+    "ProjectsPage": {
+        "title": "Proyek Pribadi",
+        "subtitle": "Kumpulan proyek yang saya kerjakan secara mandiri sebagai wadah belajar, eksplorasi ide dan penerapan secara langsung",
+        "select": {
+            "dateSort": {
+                "newest": "Terbaru",
+                "oldest": "Terlama"
+            }
+        }
+    }
+}

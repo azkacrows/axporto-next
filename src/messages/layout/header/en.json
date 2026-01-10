@@ -1,0 +1,27 @@
+{
+    "navBar": {
+        "works": {
+            "label": "Portfolio",
+            "children": [
+                {
+                    "label": "Experiences",
+                    "describe": "Career highlights and key achievements"
+                },
+                {
+                    "label": "Projects",
+                    "describe": "A collection of projects and case studies showcasing my skills"
+                },
+                {
+                    "label": "Certificates",
+                    "describe": "A list of certifications reflecting my commitment to growth"
+                }
+            ]
+        },
+        "blog": {
+            "label": "Blog"
+        },
+        "contact": {
+            "label": "Contact Me"
+        }
+    }
+}

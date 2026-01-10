@@ -1,0 +1,12 @@
+{
+    "skill": {
+        "tagline": "Core Tools & Technologies",
+        "description": "A selection of tools and libraries I use regularly to build frontend features, with attention to stability, performance, and maintainability."
+    },
+    "skillStack": {
+        "languages": "Languages",
+        "tools": "Tools",
+        "framework": "Frameworks",
+        "databases": "Databases"
+    }
+}

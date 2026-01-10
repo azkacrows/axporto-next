@@ -1,0 +1,17 @@
+{
+    "footer": {
+        "ctaside": {
+            "ask": "Have Any Question?",
+            "answer": "JUST LEAVE YOUR",
+            "piece": "EMAIL",
+            "continuedAnswer": "AND I WILL CONTACT YOU SHORTLY",
+            "placeholdertext": "Your Email"
+        },
+        "bentomedia": {
+            "descriptions": "Discover more about me - connect with me on social media!"
+        },
+        "copyright": {
+            "copyright": "Copyright © {year}, Made with ☕ and 😴 by Jamal Luthfi."
+        }
+    }
+}

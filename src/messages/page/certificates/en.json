@@ -1,0 +1,18 @@
+{
+    "certificatesPage": {
+        "title": "Certificates",
+        "subtitle": "A collection of certificates that reflect completed learning programs, skill development, and ongoing professional growth",
+        "select": {
+            "category": {
+                "all": "All Certificate",
+                "main": "Main",
+                "additional": "Additional",
+                "event": "Event"
+            },
+            "dateSort": {
+                "newest": "Newest First",
+                "oldest": "Oldest First"
+            }
+        }
+    }
+}

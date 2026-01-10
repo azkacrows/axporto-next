@@ -1,0 +1,67 @@
+{
+    "SkillList": [
+        {
+            "title": "Languages",
+            "skills": ["JavaScript", "PHP", "TypeScript", "GO", "Python", "Java"],
+            "icons": [
+                "simple-icons:javascript",
+                "simple-icons:php",
+                "simple-icons:typescript",
+                "simple-icons:goland",
+                "simple-icons:python",
+                "ant-design:java-outlined"
+            ]
+        },
+        {
+            "title": "Tools",
+            "skills": ["VSCode", "Linux", "NPM", "Figma", "Git", "Postman"],
+            "icons": [
+                "octicon:vscode-16",
+                "simple-icons:linux",
+                "simple-icons:npm",
+                "simple-icons:figma",
+                "simple-icons:git",
+                "simple-icons:postman"
+            ]
+        },
+        {
+            "title": "Frameworks",
+            "skills": [
+                "Vue",
+                "Nuxt",
+                "React",
+                "Next",
+                "Bootstrap",
+                "Tailwind",
+                "Hapi",
+                "Express",
+                "Laravel",
+                "Inertia",
+                "Spring"
+            ],
+            "icons": [
+                "simple-icons:vuedotjs",
+                "simple-icons:nuxt",
+                "simple-icons:react",
+                "simple-icons:nextdotjs",
+                "simple-icons:bootstrap",
+                "simple-icons:tailwindcss",
+                "logos:hapi",
+                "simple-icons:express",
+                "simple-icons:laravel",
+                "simple-icons:inertia",
+                "simple-icons:spring"
+            ]
+        },
+        {
+            "title": "Databases",
+            "skills": ["MySQL", "PostgreSQL", "SQLite", "Mongo DB"],
+            "icons": [
+                "simple-icons:mysql",
+                "simple-icons:postgresql",
+                "simple-icons:sqlite",
+                "simple-icons:mongodb"
+            ]
+        }
+    ]
+}

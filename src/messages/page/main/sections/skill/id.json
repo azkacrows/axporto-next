@@ -1,0 +1,12 @@
+{
+    "skill": {
+        "tagline": "Apa yang Saya Kuasai",
+        "description": "Daftar ini menampilkan teknologi yang saya pakai sehari-hari untuk membangun fitur yang nyata; fokus pada kestabilan, performa, dan kemudahan pemeliharaan"
+    },
+    "skillStack": {
+        "languages": "Bahasa",
+        "tools": "Alat-alat",
+        "framework": "Frameworks",
+        "databases": "Database"
+    }
+}

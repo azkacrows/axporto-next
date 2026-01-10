@@ -1,0 +1,17 @@
+{
+    "footer": {
+        "ctaside": {
+            "ask": "Ada Pertanyaan?",
+            "answer": "TINGGALKAN SAJA",
+            "piece": "EMAIL",
+            "continuedAnswer": "DAN SAYA AKAN MENGHUBUNGI ANDA SEGERA",
+            "placeholdertext": "Email Anda"
+        },
+        "bentomedia": {
+            "descriptions": "Mari terus berinteraksi — ikuti perjalanan saya di media sosial!"
+        },
+        "copyright": {
+            "copyright": "Hak Cipta © {year}, Dibuat dengan ☕ dan 😴 oleh Jamal Luthfi."
+        }
+    }
+}

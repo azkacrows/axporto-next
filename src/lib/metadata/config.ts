@@ -1,0 +1,151 @@
+import type { Locale } from '@/types';
+
+/**
+ * Site metadata configuration
+ * Central source of truth for all metadata across the application
+ * Following Next.js 16 best practices for SEO optimization
+ */
+
+export const siteConfig = {
+    name: 'Muhammad Jamal Luthfi',
+    applicationName: 'Jamal Portfolio',
+    description:
+        'Frontend Developer specializing in responsive, high-performance web applications. Building seamless user experiences with React, Next.js, and modern web technologies.',
+    url: 'https://axell.my.id',
+    author: {
+        name: 'Muhammad Jamal Luthfi',
+        email: 'jamal.luthfi121@gmail.com',
+        url: 'https://axell.my.id',
+        jobTitle: 'Frontend Developer',
+        image: '/assets/profile.png',
+    },
+    keywords: [
+        'Muhammad Jamal Luthfi',
+        'Jamal Luthfi',
+        'frontend developer',
+        'web development',
+        'react developer',
+        'next.js developer',
+        'typescript',
+        'portfolio',
+        'responsive design',
+        'ui/ux design',
+        'javascript',
+        'tailwind css',
+        'web performance',
+    ],
+    creator: 'Muhammad Jamal Luthfi',
+    publisher: 'Muhammad Jamal Luthfi',
+    category: 'technology',
+    classification: 'Personal Portfolio Website',
+};
+
+export const socialLinks = {
+    twitter: 'https://twitter.com/azkacrows',
+    github: 'https://github.com/azkacrows',
+    linkedin: 'https://www.linkedin.com/in/muhammad-jamal-luthfi',
+    email: 'jamal.luthfi121@gmail.com',
+} as const;
+
+export const openGraphConfig = {
+    type: 'website',
+    siteName: siteConfig.name,
+    locale: 'en_US',
+    images: {
+        default: '/og-images/ogp-en.svg',
+        width: 1200,
+        height: 630,
+        alt: siteConfig.description,
+    },
+} as const;
+
+export const twitterConfig = {
+    card: 'summary_large_image',
+    site: '@azkacrows',
+    creator: '@azkacrows',
+} as const;
+
+export const robotsConfig = {
+    index: true,
+    follow: true,
+    nocache: false,
+    googleBot: {
+        index: true,
+        follow: true,
+        noimageindex: false,
+        'max-video-preview': -1,
+        'max-image-preview': 'large' as const,
+        'max-snippet': -1,
+    },
+} as const;
+
+export const verificationConfig = {
+    // google: "",
+    yandex: '5625ce4a06426a9a',
+    bing: 'e5de2660848040178c679c2d2b561a0a',
+} as const;
+
+/**
+ * Locale-specific OpenGraph image paths
+ */
+export const localeOgImages: Record<Locale, string> = {
+    en: '/og-images/ogp-en.svg',
+    id: '/og-images/ogp-id.svg',
+    ja: '/og-images/ogp-ja.svg',
+};
+
+/**
+ * Locale-specific alternate URLs
+ */
+export function getAlternateUrls(path: string = ''): Record<Locale, string> {
+    const baseUrl = siteConfig.url;
+    return {
+        en: `${baseUrl}/en${path}`,
+        id: `${baseUrl}/id${path}`,
+        ja: `${baseUrl}/ja${path}`,
+    };
+}
+
+/**
+ * Get canonical URL for a given path and locale
+ */
+export function getCanonicalUrl(locale: Locale, path: string = ''): string {
+    return `${siteConfig.url}/${locale}${path}`;
+}
+
+/**
+ * Structured data configuration for JSON-LD
+ */
+export const structuredDataConfig = {
+    '@context': 'https://schema.org',
+    organization: {
+        name: siteConfig.name,
+        url: siteConfig.url,
+        logo: `${siteConfig.url}/assets/icon.png`,
+    },
+} as const;
+
+/**
+ * Icons configuration
+ */
+export const iconsConfig = {
+    icon: [
+        { url: '/assets/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+        { url: '/assets/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+    ],
+    apple: [{ url: '/assets/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+    other: [
+        {
+            rel: 'android-chrome',
+            url: '/assets/android-chrome-192x192.png',
+            sizes: '192x192',
+            type: 'image/png',
+        },
+        {
+            rel: 'android-chrome',
+            url: '/assets/android-chrome-512x512.png',
+            sizes: '512x512',
+            type: 'image/png',
+        },
+    ],
+};

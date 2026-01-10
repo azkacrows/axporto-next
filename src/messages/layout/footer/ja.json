@@ -1,0 +1,17 @@
+{
+    "footer": {
+        "ctaside": {
+            "ask": "ご質問はありますか？",
+            "answer": "あなたの",
+            "piece": "メールアドレス",
+            "continuedAnswer": "を入力してください。すぐにご連絡します",
+            "placeholdertext": "メールアドレス"
+        },
+        "bentomedia": {
+            "descriptions": "これからもつながっていこう！SNSでフォローし合おう！"
+        },
+        "copyright": {
+            "copyright": "著作権 © {year}、ジャマル・ルスフィが☕と😴を添えて制作しました。"
+        }
+    }
+}

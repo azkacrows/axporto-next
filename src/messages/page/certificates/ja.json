@@ -1,0 +1,18 @@
+{
+    "certificatesPage": {
+        "title": "証明書",
+        "subtitle": "修了した学習プログラム、習得した専門スキル、および継続的な職業能力向上を証明する資格・認定証明書の一覧",
+        "select": {
+            "category": {
+                "all": "すべての認定証",
+                "main": "主要資格",
+                "additional": "追加資格",
+                "event": "イベント関連"
+            },
+            "dateSort": {
+                "newest": "新しい順",
+                "oldest": "古い順"
+            }
+        }
+    }
+}

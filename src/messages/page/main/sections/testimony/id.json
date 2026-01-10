@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "text": "Jamal dengan cepat menguasai arsitektur sistem dan praktik terbaik pengujian. Ia menulis kasus-kasus pengujian dengan jelas dan terstruktur, melakukan eksplorasi pengujian secara sistematis, dan menyusun laporan bug yang dapat direproduksi dan ditindaklanjuti dengan cepat. Berpengalaman dalam pengujian API menggunakan Postman, Jamal secara andal menjalankan rangkaian pengujian regresi manual dan telah mulai mengotomatisasi pengujian kritis. Profesional, kolaboratif, dan dapat diandalkan, saya merekomendasikan sebagai Junior QA karena Jamal cepat belajar",
+        "name": "Api Al Rahman",
+        "role": "Pimpinan Divisi Frontend",
+        "company": "PT. Syntax Corporation",
+        "avatar": "/assets/testimonials/bang-api.jpg"
+    },
+    {
+        "id": 2,
+        "text": "Bapak Muhammad Jamal telah melaksanakan tugas-tugasnya dengan sangat baik dan memuaskan. Kinerja beliau sebagai Tentor mencerminkan profesionalisme, dedikasi dan tanggung jawab, sehingga turut berkontribusi pada keberhasilan proses pembelajaran siswa kami",
+        "name": "Doni Utomo, S.ST",
+        "role": "Direktur",
+        "company": "LBB Andi Utomo",
+        "avatar": "/assets/testimonials/pak-doni.jpg"
+    },
+    {
+        "id": 3,
+        "text": "Selama bekerja sebagai karyawan IT Support di PT. PJ GRC ARTIKON INDONESIA, Saudara Muhammad Jamal Luthfi telah menunjukkan dedikasi, kontribusi, serta profesionalisme kerja yang sangat baik bagi perusahaan",
+        "name": "Rizqi Daradjad S.ST",
+        "role": "Direktur",
+        "company": "PT. PJ Artikon",
+        "avatar": "/assets/testimonials/artikon.jpg"
+    },
+    {
+        "id": 4,
+        "text": "Saya bekerja sama dengan Jamal saat usaha pembuatan sepatu lokal kecil saya membutuhkan toko online. Beliau cepat memahami kebutuhan kami, mempersiapkan semuanya menggunakan WordPress dan WooCommerce, dan memandu kami sepanjang proses dengan lancar. Website berjalan dengan baik, mudah kami kelola, dan membantu kami menjangkau lebih banyak pelanggan. Jamal dapat diandalkan, responsif, dan sangat membantu sepanjang proyek berlangsung",
+        "name": "Adi",
+        "role": "Pemilik",
+        "company": "Bisnis lokal Pembuatan Sepatu",
+        "avatar": null
+    }
+]

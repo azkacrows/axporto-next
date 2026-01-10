@@ -1,0 +1,12 @@
+{
+    "ProjectsPage": {
+        "title": "Personal Projects",
+        "subtitle": "A selection of self-initiated projects showcasing ideas, experimentation, and practical implementation across different areas of interest",
+        "select": {
+            "dateSort": {
+                "newest": "Newest First",
+                "oldest": "Oldest First"
+            }
+        }
+    }
+}

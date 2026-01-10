@@ -1,0 +1,80 @@
+{
+    "experiencesPage": {
+        "title": "Professional Experience",
+        "subtitle": "An overview of professional experience, outlining responsibilities, contributions, and growth across various roles and projects",
+        "experiences": [
+            {
+                "role": "IT Support",
+                "typeOfWork": "Internship",
+                "company": "Picom4 Computer",
+                "location": "Magersari, Mojokerto (on-site)",
+                "startDate": "2019-07-22",
+                "endDate": "2019-11-16",
+                "description": [
+                    "Provided daily technical support for internet café operations and clients, including PC installation and configuration, operating systems, essential software, and troubleshooting hardware and local network issues (routers/switches, DHCP/NAT)",
+                    "Performed system and network maintenance and optimization, ensuring stable connectivity and workstation readiness, handling basic domain/hosting management, and documenting work activities throughout the internship"
+                ]
+            },
+            {
+                "role": "Junior WordPress Developer",
+                "typeOfWork": "Freelance",
+                "company": "Local Shoe Manufacturing Business",
+                "location": "Puri, Mojokerto (Hybrid)",
+                "startDate": "2020-08-21",
+                "endDate": "2021-02-14",
+                "description": [
+                    "Built and customized WordPress websites using Elementor for small businesses, including product pages and landing pages tailored to client requirements",
+                    "Optimized website SEO, security (Wordfence), and performance through proper plugin configuration, loading optimizations, and post-launch client support"
+                ]
+            },
+            {
+                "role": "IT Support Technician",
+                "typeOfWork": "Contract",
+                "company": "PT. Ponco Joyo Artikon",
+                "location": "Mojoagung, Jombang (On-site)",
+                "startDate": "2021-06-16",
+                "endDate": "2022-05-08",
+                "description": [
+                    "Provided daily IT support for office operations and project teams, including troubleshooting hardware, network, and system issues to ensure stable and reliable IT infrastructure",
+                    "Managed installation, configuration, and maintenance of construction-related software (such as CAD and project management applications), including system updates, basic security practices, and resolving compatibility issues"
+                ]
+            },
+            {
+                "role": "UI Software Developer & AI Search Engine Evaluator",
+                "typeOfWork": "Part-time",
+                "company": "RWS",
+                "location": "Maidenhead, United Kingdom (Remote)",
+                "startDate": "2024-09-02",
+                "endDate": "2024-12-28",
+                "description": [
+                    "Implemented small-scale UI adjustments and frontend components based on project specifications, with a strong focus on visual consistency, usability, and adherence to established guidelines",
+                    "Evaluated AI search results for relevance, accuracy, and content usefulness, documenting findings in accordance with RWS quality standards and evaluation procedures"
+                ]
+            },
+            {
+                "role": "Frontend Private Tutor",
+                "typeOfWork": "Part-time",
+                "company": "LBB Andi Utomo",
+                "location": "Mojoagung, Jombang (Hybrid)",
+                "startDate": "2024-02-12",
+                "endDate": "2025-05-24",
+                "description": [
+                    "Taught frontend fundamentals (HTML, CSS, and JavaScript) using a project-based learning approach, covering responsive design and basic UI principles while guiding students from planning to web project implementation",
+                    "Conducted code reviews and hands-on mentoring on industry practices, including structured code writing, consistent styling, and basic performance optimization to improve code quality and student readiness for modern frontend development"
+                ]
+            },
+            {
+                "role": "Manual Test Engineer ",
+                "typeOfWork": "Contract",
+                "company": "PT. Syntax Corporation",
+                "location": "East Bekasi (Hybrid)",
+                "startDate": "2025-02-08",
+                "endDate": "2025-07-13",
+                "description": [
+                    "Performed manual testing (functional, UI, and regression) on React/Next.js web applications, creating structured test cases and documenting bugs with clear reproduction steps using tools such as Jira and Taiga",
+                    "Collaborated closely with frontend and backend teams to validate bug fixes, ensure UI consistency and responsiveness, and prevent issues prior to release"
+                ]
+            }
+        ]
+    }
+}

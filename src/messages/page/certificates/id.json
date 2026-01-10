@@ -1,0 +1,18 @@
+{
+    "certificatesPage": {
+        "title": "Sertifikat",
+        "subtitle": "Kumpulan sertifikat yang mencerminkan program pembelajaran yang telah saya selesaikan, pengembangan keterampilan saya, dan pertumbuhan profesional saya yang berkelanjutan",
+        "select": {
+            "category": {
+                "all": "Semua Sertifikat",
+                "main": "Utama",
+                "additional": "Penunjang",
+                "event": "Acara"
+            },
+            "dateSort": {
+                "newest": "Terbaru",
+                "oldest": "Terlama"
+            }
+        }
+    }
+}

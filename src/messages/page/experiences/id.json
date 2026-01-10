@@ -1,0 +1,80 @@
+{
+    "experiencesPage": {
+        "title": "Pengalaman Profesional",
+        "subtitle": "Gambaran umum pengalaman profesional saya yang menjelaskan tanggung jawab, kontribusi, serta perkembangan saya dalam berbagai peran dan proyek",
+        "experiences": [
+            {
+                "role": "IT Support",
+                "typeOfWork": "Prakerin",
+                "company": "Picom4 Computer",
+                "location": "Magersari, Mojokerto (Dilokasi)",
+                "startDate": "2019-07-22",
+                "endDate": "2019-11-16",
+                "description": [
+                    "Menangani dukungan teknis harian untuk operasional warnet dan klien: instalasi & konfigurasi PC, sistem operasi, software dasar, serta troubleshooting hardware dan jaringan lokal (router/switch, DHCP/NAT)",
+                    "Melakukan pemeliharaan dan optimasi sistem serta jaringan: memastikan kestabilan koneksi, kesiapan workstation, pengelolaan domain/hosting sederhana, dan penyusunan laporan pekerjaan selama masa magang"
+                ]
+            },
+            {
+                "role": "Junior WordPress Developer",
+                "typeOfWork": "Freelance",
+                "company": "Pabrik Sepatu UMKM",
+                "location": "Puri, Mojokerto (Hibrid)",
+                "startDate": "2020-08-21",
+                "endDate": "2021-02-14",
+                "description": [
+                    "Membangun dan menyesuaikan website WordPress menggunakan Elementor untuk kebutuhan UMKM, termasuk pembuatan halaman produk, dan landing page",
+                    "Mengoptimalkan kualitas website dari sisi SEO, keamanan (wordfence), dan performa, mencakup konfigurasi plugin pendukung, optimasi loading, serta pendampingan klien hingga tahap pasca-peluncuran"
+                ]
+            },
+            {
+                "role": "IT Support Technician",
+                "typeOfWork": "Kontrak",
+                "company": "PT. Ponco Joyo Artikon",
+                "location": "Mojoagung, Jombang (Dilokasi)",
+                "startDate": "2021-06-16",
+                "endDate": "2022-05-08",
+                "description": [
+                    "Menyediakan dukungan IT harian untuk operasional kantor dan proyek, termasuk troubleshooting perangkat keras, jaringan, dan sistem, serta memastikan stabilitas infrastruktur IT perusahaan",
+                    "Mengelola instalasi, konfigurasi, dan pemeliharaan aplikasi pendukung proyek konstruksi (seperti CAD dan aplikasi manajemen proyek), termasuk update sistem, keamanan dasar, dan penyelesaian isu kompatibilitas"
+                ]
+            },
+            {
+                "role": "UI Software Developer & AI Search Engine Evaluator",
+                "typeOfWork": "Paruh Waktu",
+                "company": "RWS",
+                "location": "Maidenhead, United Kingdom (Remote)",
+                "startDate": "2024-09-02",
+                "endDate": "2024-12-28",
+                "description": [
+                    "Melakukan penyesuaian UI dan komponen front-end berskala kecil sesuai spesifikasi proyek, dengan fokus pada konsistensi tampilan, usability, dan kepatuhan terhadap guideline yang ditetapkan",
+                    "Mengevaluasi kualitas hasil pencarian AI berdasarkan relevansi, akurasi, dan kegunaan konten, serta mendokumentasikan temuan sesuai standar evaluasi dan prosedur kualitas RWS"
+                ]
+            },
+            {
+                "role": "Tutor Privat Frontend",
+                "typeOfWork": "Paruh Waktu",
+                "company": "LBB Andi Utomo",
+                "location": "Mojoagung, Jombang (Hibrid)",
+                "startDate": "2024-02-12",
+                "endDate": "2025-05-24",
+                "description": [
+                    "Mengajar fundamental frontend (HTML, CSS, JavaScript) dengan pendekatan project-based learning, termasuk responsive design dan prinsip dasar UI, serta membimbing siswa dari tahap perencanaan hingga implementasi proyek web",
+                    "Melakukan code review dan pendampingan praktik industri seperti penulisan kode terstruktur, styling konsisten, dan optimasi dasar performa untuk meningkatkan kualitas dan kesiapan siswa menghadapi pengembangan frontend modern"
+                ]
+            },
+            {
+                "role": "Manual Test Engineer",
+                "typeOfWork": "Kontrak",
+                "company": "PT. Syntax Corporation",
+                "location": "Bekasi Timur (Hibrid)",
+                "startDate": "2025-02-08",
+                "endDate": "2025-07-13",
+                "description": [
+                    "Melakukan manual testing (functional, UI, regresi) pada aplikasi web berbasis React/Next.js, menyusun test case, serta mendokumentasikan dan melaporkan bug dengan langkah reproduksi yang jelas menggunakan tools seperti Jira atau Taiga",
+                    "Berkolaborasi erat dengan tim frontend maupun backend untuk memvalidasi perbaikan bug, memastikan konsistensi UI, responsivitas, dan mencegah issue sebelum rilis"
+                ]
+            }
+        ]
+    }
+}

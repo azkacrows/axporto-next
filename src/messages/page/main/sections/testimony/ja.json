@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "text": "Jamalはシステムアーキテクチャやテストのベストプラクティスを短期間で習得しました。明確で構造化されたテストケースを作成し、体系的な探索的テストを実施し、再現性が高く実行可能なバグレポートを提出します。Postmanを用いたAPIテストの経験があり、手動の回帰テストスイートを安定して実行しています。また、重要なテストの自動化にも着手しています。プロフェッショナルで協調性があり、信頼できる人材で、学習スピードの速いジュニアQAとして強く推薦できます。",
+        "name": "Api Al Rahman",
+        "role": "フロントエンドリード",
+        "company": "PT. Syntax Corporation",
+        "avatar": "/assets/testimonials/bang-api.jpg"
+    },
+    {
+        "id": 2,
+        "text": "Jamal氏はチューターとしての職務を非常に良好かつ満足のいく形で遂行しました。そのパフォーマンスは高い専門性、献身性、責任感を示しており、学習プロセスの成功に大きく貢献しました。",
+        "name": "Doni Utomo, S.ST",
+        "role": "代表",
+        "company": "LBB Andi Utomo",
+        "avatar": "/assets/testimonials/pak-doni.jpg"
+    },
+    {
+        "id": 3,
+        "text": "PT. PJ GRC ARTIKONにてITサポートとして勤務していた期間中、Jamal氏は会社に対して優れた献身性、貢献度、そして高い業務上のプロフェッショナリズムを示しました。",
+        "name": "Rizqi Daradjad S.ST",
+        "role": "代表",
+        "company": "PT. PJ Artikon",
+        "avatar": "/assets/testimonials/artikon.jpg"
+    },
+    {
+        "id": 4,
+        "text": "地元の小規模な靴製造業である当社がオンラインストアを必要としていた際に、Jamalと一緒に仕事をしました。彼は要件を素早く理解し、WordPressとWooCommerceを用いてすべてを構築し、プロセス全体を通して丁寧にサポートしてくれました。ウェブサイトは安定して動作し、私たちにとって管理しやすく、より多くの顧客にリーチすることができました。Jamalはプロジェクト全体を通して信頼でき、迅速に対応してくれる、本当に頼れる存在でした。",
+        "name": "Adi",
+        "role": "オーナー",
+        "company": "地元の靴製造業",
+        "avatar": null
+    }
+]
