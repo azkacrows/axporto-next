@@ -22,7 +22,7 @@ export default function ProjectsCard({
     techStack = ['React', 'Node.js', 'Next.js', 'Typescript', 'Javascript', 'Tailwind CSS'],
     image = '/assets/Placeholder.png',
     demo,
-    source = '#',
+    source,
     type = 'web',
 }: PortfoliosCardProps) {
     const { isMobile } = useMediaQuery();
@@ -91,16 +91,18 @@ export default function ProjectsCard({
                         </Link>
                     </Button>
                 )}
-                <Button
-                    size={'sm'}
-                    className="align-middle shrink w-full font-semibold text-center text-sm py-2 px-6 rounded-sm"
-                    type="button"
-                    asChild
-                >
-                    <Link target="_blank" href={source}>
-                        Source Code
-                    </Link>
-                </Button>
+                {source && (
+                    <Button
+                        size={'sm'}
+                        className="align-middle shrink w-full font-semibold text-center text-sm py-2 px-6 rounded-sm"
+                        type="button"
+                        asChild
+                    >
+                        <Link target="_blank" href={source}>
+                            Source Code
+                        </Link>
+                    </Button>
+                )}
             </CardFooter>
         </Card>
     );

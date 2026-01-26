@@ -34,7 +34,7 @@ function Projects() {
                             techStack={project.techStack}
                             image={project.image || '/assets/Placeholder.png'}
                             demo={project.demo || undefined}
-                            source={project.source || '#'}
+                            source={project.source || undefined}
                             type={project.type}
                         />
                     ))}

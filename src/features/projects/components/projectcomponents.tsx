@@ -103,13 +103,13 @@ export default function projectcomponents({ projects }: ProjectsComponentsProps)
                 <div className="flex flex-row items-center-safe justify-center-safe flex-wrap gap-8 mx-auto">
                     {visibleProjects.map((project) => (
                         <ProjectsCard
-                            key={project.source}
+                            key={project.source || project.title}
                             title={project.title}
                             desc={project.desc}
                             techStack={project.techStack}
                             image={project.image ?? '/assets/Placeholder.png'}
                             demo={project.demo ?? undefined}
-                            source={project.source}
+                            source={project.source ?? undefined}
                             type={project.type}
                         />
                     ))}

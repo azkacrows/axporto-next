@@ -364,5 +364,25 @@
         "source": "https://github.com/azkacrows/Tugas-HTML-dan-CSS",
         "techStack": ["Html", "Css"],
         "date": "2022-07-01"
+    },
+    {
+        "title": "Final Whistle",
+        "desc": "Tax Firm Landing Pages",
+        "type": "Frontend",
+        "image": "/assets/projects/finalwhistle.PNG",
+        "demo": "https://www.finalwhistle.my.id/",
+        "source": "",
+        "techStack": ["React.Js", "Next.Js", "Tailwind Css", "Shadcn UI", "Framer Motion"],
+        "date": "2026-01-23"
+    },
+    {
+        "title": "Fastprint",
+        "desc": "Ini adalah project untuk test di Fastprint",
+        "type": "Fullstack",
+        "image": "/assets/projects/fastprint.PNG",
+        "demo": "",
+        "source": "https://github.com/azkacrows/fastprint-test",
+        "techStack": ["React.Js", "Next.Js", "Tailwind Css", "Shadcn UI", "Framer Motion"],
+        "date": "2026-01-25"
     }
 ]
