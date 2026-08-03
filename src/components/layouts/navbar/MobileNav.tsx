@@ -16,9 +16,13 @@ import type { NavItem } from '@/types/layouts/navbar';
 import ToggleLanguage from '@/components/layouts/navbar/ToggleLanguage';
 
 export function MobileNav({ navItems, languages }: { navItems: NavItem[]; languages: Language[] }) {
+    const [open, setOpen] = React.useState(false);
+
+    const closeDrawer = () => setOpen(false);
+
     return (
         <div className="md:hidden flex items-center">
-            <Sheet>
+            <Sheet open={open} onOpenChange={setOpen}>
                 <SheetTrigger asChild>
                     <Button
                         className="w-12 text-foreground hover:bg-transparent bg-inherit focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0"
@@ -52,6 +56,7 @@ export function MobileNav({ navItems, languages }: { navItems: NavItem[]; langua
                                                         <Link
                                                             className="focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 focus:outline-none focus-visible:outline-none focus:bg-background focus-visible:bg-background"
                                                             href={child.href || ''}
+                                                            onClick={closeDrawer}
                                                         >
                                                             <div className="text-sm leading-none font-medium mb-0.5">
                                                                 {child.label}
@@ -73,6 +78,7 @@ export function MobileNav({ navItems, languages }: { navItems: NavItem[]; langua
                                         href={item.href || ''}
                                         className="block py-2 my-1 px-1 hover:bg-background focus:ring-0 focus-visible:ring-0 focus-visible:ring-offset-0 focus:outline-none focus-visible:outline-none focus:bg-background focus-visible:bg-background rounded-sm"
                                         onClick={(e) => {
+                                            closeDrawer();
                                             if (item.scroll && item.href?.startsWith('/#')) {
                                                 e.preventDefault();
                                                 const targetId = item.href.replace('/#', '');
@@ -93,7 +99,11 @@ export function MobileNav({ navItems, languages }: { navItems: NavItem[]; langua
                             )
                         )}
                         <div className="mt-8">
-                            <ToggleLanguage languages={languages} variant="inline" />
+                            <ToggleLanguage
+                                languages={languages}
+                                variant="inline"
+                                onSelect={closeDrawer}
+                            />
                         </div>
                     </div>
                 </SheetContent>

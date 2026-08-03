@@ -12,12 +12,21 @@ import type { Language } from '@/types/intl/i18n';
 
 type ToggleLanguageVariant = 'inline' | 'dropdown';
 
-type ToggleLanguageProps = { languages: Language[]; variant: ToggleLanguageVariant };
+type ToggleLanguageProps = {
+    languages: Language[];
+    variant: ToggleLanguageVariant;
+    onSelect?: () => void;
+};
 
-const ToggleLanguage = ({ languages, variant }: ToggleLanguageProps) => {
+const ToggleLanguage = ({ languages, variant, onSelect }: ToggleLanguageProps) => {
     const { locale, switchLocale } = useLocaleHook();
 
     const currentLabel = languages.find((l) => l.code === locale)?.name ?? locale.toUpperCase();
+
+    const handleSelect = (code: Language['code']) => {
+        switchLocale(code);
+        onSelect?.();
+    };
 
     return (
         <>
@@ -32,7 +41,7 @@ const ToggleLanguage = ({ languages, variant }: ToggleLanguageProps) => {
                             )}
                             <button
                                 type="button"
-                                onClick={() => switchLocale(lang.code)}
+                                onClick={() => handleSelect(lang.code)}
                                 aria-label={lang.desc}
                                 aria-current={lang.code === locale ? 'true' : undefined}
                                 className={`min-h-11 px-2 text-xs uppercase tracking-[0.2em] transition-opacity cursor-pointer focus:outline-none focus-visible:outline-none focus-visible:underline focus-visible:underline-offset-4 ${
@@ -66,7 +75,7 @@ const ToggleLanguage = ({ languages, variant }: ToggleLanguageProps) => {
                         {languages.map((lang) => (
                             <DropdownMenuItem
                                 key={lang.code}
-                                onClick={() => switchLocale(lang.code)}
+                                onClick={() => handleSelect(lang.code)}
                                 className="cursor-pointer hover:bg-background transition-colors focus:bg-background data-[state=open]:bg-background data-[state=open]:hover:bg-background data-[state=open]:focus:bg-background"
                             >
                                 <div className="w-6 text-sm leading-none font-medium">
