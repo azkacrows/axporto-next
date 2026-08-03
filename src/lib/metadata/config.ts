@@ -64,12 +64,14 @@ export const socialLinks = {
     email: 'jamal.luthfi121@gmail.com',
 } as const;
 
+const defaultOgImage = '/og-images/ogp-en.png';
+
 export const openGraphConfig = {
     type: 'website',
     siteName: siteConfig.name,
     locale: 'en_US',
     images: {
-        default: '/og-images/ogp-en.svg',
+        default: defaultOgImage,
         width: 1200,
         height: 630,
         alt: siteConfig.description,
@@ -106,9 +108,9 @@ export const verificationConfig = {
  * Locale-specific OpenGraph image paths
  */
 export const localeOgImages: Record<Locale, string> = {
-    en: '/og-images/ogp-en.svg',
-    id: '/og-images/ogp-id.svg',
-    ja: '/og-images/ogp-ja.svg',
+    en: defaultOgImage,
+    id: defaultOgImage,
+    ja: defaultOgImage,
 };
 
 /**

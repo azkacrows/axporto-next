@@ -55,7 +55,7 @@ export async function generateLayoutMetadata(locale: Locale): Promise<Metadata> 
                     width: openGraphConfig.images.width,
                     height: openGraphConfig.images.height,
                     alt: messages.ogImageAlt,
-                    type: 'image/svg+xml',
+                    type: 'image/png',
                 },
             ],
         },
