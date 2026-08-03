@@ -7,7 +7,7 @@ const Photo = ({ source }: { source: string }) => {
             <div className="relative w-full">
                 <Image
                     className="w-full h-auto rounded-lg shadow-lg"
-                    alt="Profile photo of Jamal, Full-stack Developer"
+                    alt="Profile photo of Jamal, Fullstack Developer"
                     src={source}
                     width={280}
                     height={420}
