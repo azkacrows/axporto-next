@@ -33,12 +33,12 @@ export function MobileNav({ navItems, languages }: { navItems: NavItem[]; langua
                 </SheetTrigger>
                 <SheetContent
                     side="right"
-                    className="w-3xs sm:w-2xs bg-popover text-popover-foreground border-l border-l-ring md:hidden"
+                    className="w-2xs sm:w-xs bg-popover text-popover-foreground border-l border-l-ring md:hidden"
                 >
-                    <SheetHeader className="text-left">
+                    <SheetHeader className="text-left pr-12">
                         <SheetTitle className="text-xl font-bold ">Navigation</SheetTitle>
                     </SheetHeader>
-                    <div className="flex flex-col gap-1 px-4">
+                    <div className="flex flex-1 flex-col gap-1 overflow-y-auto px-4">
                         {navItems.map((item, index) =>
                             item.children ? (
                                 <Accordion key={index} type="single" collapsible className="w-full">
@@ -98,13 +98,13 @@ export function MobileNav({ navItems, languages }: { navItems: NavItem[]; langua
                                 </React.Fragment>
                             )
                         )}
-                        <div className="mt-8">
-                            <ToggleLanguage
-                                languages={languages}
-                                variant="inline"
-                                onSelect={closeDrawer}
-                            />
-                        </div>
+                    </div>
+                    <div className="border-t border-foreground/15 px-4 pb-2">
+                        <ToggleLanguage
+                            languages={languages}
+                            variant="inline"
+                            onSelect={closeDrawer}
+                        />
                     </div>
                 </SheetContent>
             </Sheet>
