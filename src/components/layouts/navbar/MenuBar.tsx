@@ -21,7 +21,7 @@ export function MenuBar({ navItems, languages }: { navItems: NavItem[]; language
         <>
             <MobileNav navItems={navItems} languages={languages} />
             <div className="hidden md:flex">
-                <NavigationMenu className="**:data-[slot=navigation-menu-viewport]:bg-background **:data-[slot=navigation-menu-viewport]:border-foreground/20">
+                <NavigationMenu viewport={false}>
                     <NavigationMenuList>
                         {navItems.map((item, index) =>
                             item.children ? (
@@ -29,7 +29,7 @@ export function MenuBar({ navItems, languages }: { navItems: NavItem[]; language
                                     <NavigationMenuTrigger className="cursor-pointer hover:underline hover:underline-offset-4 active:underline active:underline-offset-4 focus:underline focus:underline-offset-4 data-[state=open]:underline data-[state=open]:underline-offset-4 font-normal hover:bg-background focus:bg-background data-[state=open]:bg-background data-[state=open]:hover:bg-background data-[state=open]:focus:bg-background">
                                         {item.label}
                                     </NavigationMenuTrigger>
-                                    <NavigationMenuContent>
+                                    <NavigationMenuContent className="bg-background! border-foreground/20 left-1/2 z-50 -translate-x-1/2">
                                         <NavigationMenuList className="grid w-lg gap-1 grid-cols-3">
                                             {item.children.map((child, childIndex) => (
                                                 <ListItem
