@@ -21,7 +21,7 @@ export function MenuBar({ navItems, languages }: { navItems: NavItem[]; language
         <>
             <MobileNav navItems={navItems} languages={languages} />
             <div className="hidden md:flex">
-                <NavigationMenu>
+                <NavigationMenu className="**:data-[slot=navigation-menu-viewport]:bg-background **:data-[slot=navigation-menu-viewport]:border-foreground/20">
                     <NavigationMenuList>
                         {navItems.map((item, index) =>
                             item.children ? (
@@ -77,12 +77,21 @@ function ListItem({
 }: React.ComponentPropsWithoutRef<'li'> & { href: string }) {
     return (
         <li {...props}>
-            <NavigationMenuLink className="hover:bg-background focus:bg-background" asChild>
+            <NavigationMenuLink
+                className="group/item flex-row items-start gap-2 hover:bg-transparent focus:bg-transparent"
+                asChild
+            >
                 <Link href={href}>
-                    <div className="text-sm leading-none font-medium">{title}</div>
-                    <p className="text-muted-foreground text-sm leading-snug">
-                        {children}
-                    </p>
+                    <span
+                        aria-hidden="true"
+                        className="bg-foreground mt-0.5 h-4 w-2 shrink-0 -skew-x-12 -translate-x-0.5 opacity-0 transition duration-200 group-hover/item:translate-x-0 group-hover/item:opacity-100 group-focus/item:translate-x-0 group-focus/item:opacity-100 motion-reduce:transition-none"
+                    />
+                    <span className="flex flex-col gap-1">
+                        <span className="text-sm leading-none font-medium">{title}</span>
+                        <span className="text-muted-foreground group-hover/item:text-foreground group-focus/item:text-foreground text-sm leading-snug transition-colors motion-reduce:transition-none">
+                            {children}
+                        </span>
+                    </span>
                 </Link>
             </NavigationMenuLink>
         </li>
