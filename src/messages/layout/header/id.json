@@ -1,5 +1,7 @@
 {
     "navBar": {
+        "menuTitle": "Menu",
+        "menuDescription": "Jelajahi halaman dan ubah bahasa situs.",
         "works": {
             "label": "Portfolio",
             "children": [
