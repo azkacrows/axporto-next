@@ -30,7 +30,7 @@ export function MenuBar({ navItems, languages }: { navItems: NavItem[]; language
                                         {item.label}
                                     </NavigationMenuTrigger>
                                     <NavigationMenuContent className="bg-background! border-foreground/20 left-1/2 z-50 -translate-x-1/2">
-                                        <NavigationMenuList className="grid w-lg gap-1 grid-cols-3 lg:w-2xl">
+                                        <NavigationMenuList className="grid w-xl max-w-[calc(100vw-2rem)] gap-1 grid-cols-3 lg:w-2xl">
                                             {item.children.map((child, childIndex) => (
                                                 <ListItem
                                                     key={childIndex}
