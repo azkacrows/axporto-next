@@ -27,7 +27,7 @@ export async function generateLayoutMetadata(locale: Locale): Promise<Metadata> 
     return {
         metadataBase: new URL(siteConfig.url),
         title: {
-            default: `${siteConfig.author.name} - ${siteConfig.author.jobTitle}`,
+            default: messages.title,
             template: `%s | ${siteConfig.author.name}`,
         },
         description: messages.description,
@@ -245,11 +245,15 @@ export function generatePersonJsonLd(_locale: Locale) {
         },
         sameAs: [socialLinks.github, socialLinks.linkedin, socialLinks.twitter],
         knowsAbout: [
+            'Fullstack Development',
             'Frontend Development',
             'React',
             'Next.js',
+            'Vue.js',
             'TypeScript',
+            'Node.js',
             'Web Performance',
+            'Software Testing',
             'UI/UX Design',
         ],
     };

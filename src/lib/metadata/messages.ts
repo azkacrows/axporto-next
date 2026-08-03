@@ -11,28 +11,27 @@ export type { MetadataMessages } from '@/types/lib/metadata';
  * English metadata messages
  */
 const enMessages: MetadataMessages = {
-    title: 'Muhammad Jamal Luthfi - Frontend Developer Portfolio',
+    title: 'Muhammad Jamal Luthfi - Fullstack Developer Portfolio',
     description:
-        'Experienced Frontend Developer specializing in building responsive, high-performance web applications. Expert in React, Next.js, TypeScript, and modern web technologies. View my portfolio of projects, professional experience, and certifications.',
-    ogImageAlt: 'Muhammad Jamal Luthfi - Frontend Developer Portfolio | React & Next.js Expert',
+        'Fullstack developer based in Jombang, Indonesia. I build fast, accessible web apps with React, Next.js, TypeScript and Vue, backed by hands-on QA experience.',
+    ogImageAlt: 'Muhammad Jamal Luthfi, Fullstack Developer portfolio',
     projects: {
         title: 'Projects - Web Development Portfolio',
         description:
-            'Explore my portfolio of web development projects featuring modern web applications, UI components, and frontend solutions built with React, Next.js, TypeScript, and Tailwind CSS. Demonstrating expertise in responsive design and web performance optimization.',
-        ogImageAlt: 'Jamal Luthfi Projects - Web Development Portfolio Showcase',
+            'Web projects built with React, Next.js, Vue, TypeScript and Tailwind CSS, with an emphasis on responsive layouts and measured web performance.',
+        ogImageAlt: 'Jamal Luthfi projects, web development portfolio',
     },
     experiences: {
-        title: 'Professional Experience - Frontend Developer Career',
+        title: 'Professional Experience - Fullstack Developer Career',
         description:
-            'Comprehensive overview of my professional journey as a Frontend Developer. Detailed insights into roles, responsibilities, technical contributions, and career growth across various web development projects and organizations.',
-        ogImageAlt: 'Jamal Luthfi Professional Experience - Frontend Developer Career Path',
+            'Seven years from IT support to fullstack engineering. Roles, responsibilities and technical contributions across frontend, QA and infrastructure work.',
+        ogImageAlt: 'Jamal Luthfi professional experience and career path',
     },
     certificates: {
         title: 'Certifications & Achievements - Professional Development',
         description:
-            'Professional certifications and achievements showcasing continuous learning in web development, frontend technologies, and software engineering. Evidence of completed training programs and skill development in React, Next.js, and modern web standards.',
-        ogImageAlt:
-            'Jamal Luthfi Certifications - Professional Development & Learning Achievements',
+            'Certifications in web development, frontend frameworks, networking and cloud fundamentals, evidencing continuous self-directed learning since 2019.',
+        ogImageAlt: 'Jamal Luthfi certifications and professional development',
     },
 };
 
@@ -40,27 +39,27 @@ const enMessages: MetadataMessages = {
  * Indonesian metadata messages
  */
 const idMessages: MetadataMessages = {
-    title: 'Muhammad Jamal Luthfi - Portofolio Frontend Developer',
+    title: 'Muhammad Jamal Luthfi - Portofolio Fullstack Developer',
     description:
-        'Frontend Developer berpengalaman yang berspesialisasi dalam membangun aplikasi web responsif dan berkinerja tinggi. Ahli dalam React, Next.js, TypeScript, dan teknologi web modern. Lihat portofolio proyek, pengalaman profesional, dan sertifikasi saya.',
-    ogImageAlt: 'Muhammad Jamal Luthfi - Portofolio Frontend Developer | Ahli React & Next.js',
+        'Fullstack developer asal Jombang, Indonesia. Membangun aplikasi web yang cepat dan mudah diakses dengan React, Next.js, TypeScript, dan Vue.',
+    ogImageAlt: 'Muhammad Jamal Luthfi, portofolio Fullstack Developer',
     projects: {
         title: 'Karya Pribadi - Portofolio Pengembangan Web',
         description:
-            'Jelajahi portofolio proyek pengembangan web saya yang menampilkan aplikasi web modern, komponen UI, dan solusi frontend yang dibangun dengan React, Next.js, TypeScript, dan Tailwind CSS. Mendemonstrasikan keahlian dalam desain responsif dan optimasi performa web.',
-        ogImageAlt: 'Proyek Jamal Luthfi - Showcase Portofolio Pengembangan Web',
+            'Proyek web yang dibangun dengan React, Next.js, Vue, TypeScript, dan Tailwind CSS, dengan fokus pada tata letak responsif dan performa web.',
+        ogImageAlt: 'Proyek Jamal Luthfi, portofolio pengembangan web',
     },
     experiences: {
-        title: 'Pengalaman Profesional - Karier Frontend Developer',
+        title: 'Pengalaman Profesional - Karier Fullstack Developer',
         description:
-            'Gambaran komprehensif perjalanan profesional saya sebagai Frontend Developer. Wawasan detail tentang peran, tanggung jawab, kontribusi teknis, dan pertumbuhan karier di berbagai proyek pengembangan web dan organisasi.',
-        ogImageAlt: 'Pengalaman Profesional Jamal Luthfi - Jalur Karier Frontend Developer',
+            'Tujuh tahun dari IT support hingga fullstack engineering. Peran, tanggung jawab, dan kontribusi teknis di bidang frontend, QA, dan infrastruktur.',
+        ogImageAlt: 'Pengalaman profesional Jamal Luthfi dan jalur karier',
     },
     certificates: {
         title: 'Sertifikasi & Pencapaian - Pengembangan Profesional',
         description:
-            'Sertifikasi profesional dan pencapaian yang menunjukkan pembelajaran berkelanjutan dalam pengembangan web, teknologi frontend, dan rekayasa perangkat lunak. Bukti program pelatihan yang telah diselesaikan dan pengembangan keterampilan dalam React, Next.js, dan standar web modern.',
-        ogImageAlt: 'Sertifikasi Jamal Luthfi - Pengembangan Profesional & Pencapaian Pembelajaran',
+            'Sertifikasi di bidang pengembangan web, framework frontend, jaringan, dan dasar cloud sebagai bukti pembelajaran mandiri sejak 2019.',
+        ogImageAlt: 'Sertifikasi Jamal Luthfi dan pengembangan profesional',
     },
 };
 
@@ -68,27 +67,26 @@ const idMessages: MetadataMessages = {
  * Japanese metadata messages
  */
 const jaMessages: MetadataMessages = {
-    title: 'Muhammad Jamal Luthfi - フロントエンド開発者ポートフォリオ',
+    title: 'Muhammad Jamal Luthfi - フルスタック開発者ポートフォリオ',
     description:
-        '経験豊富なフロントエンド開発者として、レスポンシブで高性能なWebアプリケーションの構築を専門としています。React、Next.js、TypeScript、最新のWeb技術のエキスパート。プロジェクト、職務経験、資格をご覧ください。',
-    ogImageAlt:
-        'Muhammad Jamal Luthfi - フロントエンド開発者ポートフォリオ | React & Next.jsエキスパート',
+        'インドネシア・ジョンバン拠点のフルスタック開発者。React、Next.js、TypeScript、Vueで高速かつアクセシブルなWebアプリを構築します。',
+    ogImageAlt: 'Muhammad Jamal Luthfi、フルスタック開発者ポートフォリオ',
     projects: {
         title: 'プロジェクト - Web開発ポートフォリオ',
         description:
-            'React、Next.js、TypeScript、Tailwind CSSで構築された最新のWebアプリケーション、UIコンポーネント、フロントエンドソリューションを特徴とするWeb開発プロジェクトのポートフォリオをご覧ください。レスポンシブデザインとWebパフォーマンス最適化の専門知識を実証しています。',
-        ogImageAlt: 'Jamal Luthfi プロジェクト - Web開発ポートフォリオショーケース',
+            'React、Next.js、Vue、TypeScript、Tailwind CSSで構築したWebプロジェクト。レスポンシブなレイアウトとWebパフォーマンスを重視しています。',
+        ogImageAlt: 'Jamal Luthfi プロジェクト - Web開発ポートフォリオ',
     },
     experiences: {
-        title: '職務経験 - フロントエンド開発者のキャリア',
+        title: '職務経験 - フルスタック開発者のキャリア',
         description:
-            'フロントエンド開発者としての私の職業的な歩みの包括的な概要。さまざまなWeb開発プロジェクトや組織における役割、責任、技術的貢献、キャリアの成長に関する詳細な洞察。',
-        ogImageAlt: 'Jamal Luthfi 職務経験 - フロントエンド開発者のキャリアパス',
+            'ITサポートからフルスタックエンジニアリングまでの7年間。フロントエンド、QA、インフラ領域での役割と技術的貢献をご紹介します。',
+        ogImageAlt: 'Jamal Luthfi 職務経験 - フルスタック開発者のキャリアパス',
     },
     certificates: {
         title: '資格と実績 - 専門能力開発',
         description:
-            'Web開発、フロントエンド技術、ソフトウェアエンジニアリングにおける継続的な学習を示す専門資格と実績。React、Next.js、最新のWeb標準における完了したトレーニングプログラムとスキル開発の証明。',
+            'Web開発、フロントエンドフレームワーク、ネットワーク、クラウド基礎の資格。2019年から継続している独学の記録です。',
         ogImageAlt: 'Jamal Luthfi 資格 - 専門能力開発と学習実績',
     },
 };
