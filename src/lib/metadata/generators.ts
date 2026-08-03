@@ -239,9 +239,9 @@ export function generatePersonJsonLd(_locale: Locale) {
         description: siteConfig.description,
         image: {
             '@type': 'ImageObject',
-            url: `${siteConfig.url}${siteConfig.author.image}`,
-            width: 512,
-            height: 512,
+            url: `${siteConfig.url}${siteConfig.author.image.url}`,
+            width: siteConfig.author.image.width,
+            height: siteConfig.author.image.height,
         },
         sameAs: [socialLinks.github, socialLinks.linkedin, socialLinks.twitter],
         knowsAbout: [
