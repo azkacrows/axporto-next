@@ -1,4 +1,4 @@
-import type { Locale } from '@/types';
+import { defaultLocale, type Locale } from '@/types';
 
 /**
  * Site metadata configuration
@@ -101,12 +101,12 @@ export const localeOgImages: Record<Locale, string> = {
 /**
  * Locale-specific alternate URLs
  */
-export function getAlternateUrls(path: string = ''): Record<Locale, string> {
-    const baseUrl = siteConfig.url;
+export function getAlternateUrls(path: string = ''): Record<Locale | 'x-default', string> {
     return {
-        en: `${baseUrl}/en${path}`,
-        id: `${baseUrl}/id${path}`,
-        ja: `${baseUrl}/ja${path}`,
+        en: getCanonicalUrl('en', path),
+        id: getCanonicalUrl('id', path),
+        ja: getCanonicalUrl('ja', path),
+        'x-default': getCanonicalUrl(defaultLocale, path),
     };
 }
 
@@ -114,7 +114,7 @@ export function getAlternateUrls(path: string = ''): Record<Locale, string> {
  * Get canonical URL for a given path and locale
  */
 export function getCanonicalUrl(locale: Locale, path: string = ''): string {
-    return `${siteConfig.url}/${locale}${path}`;
+    return `${siteConfig.url}/${locale}${path}/`;
 }
 
 /**
