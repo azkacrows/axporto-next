@@ -30,7 +30,7 @@ export function MenuBar({ navItems, languages }: { navItems: NavItem[]; language
                                         {item.label}
                                     </NavigationMenuTrigger>
                                     <NavigationMenuContent className="bg-background! border-foreground/20 left-1/2 z-50 -translate-x-1/2">
-                                        <NavigationMenuList className="grid w-lg gap-1 grid-cols-3">
+                                        <NavigationMenuList className="grid w-lg gap-1 grid-cols-3 lg:w-2xl">
                                             {item.children.map((child, childIndex) => (
                                                 <ListItem
                                                     key={childIndex}
@@ -88,7 +88,7 @@ function ListItem({
                     />
                     <span className="flex flex-col gap-1">
                         <span className="text-sm leading-none font-medium">{title}</span>
-                        <span className="text-muted-foreground group-hover/item:text-foreground group-focus/item:text-foreground text-sm leading-snug transition-colors motion-reduce:transition-none">
+                        <span className="text-muted-foreground group-hover/item:text-foreground group-focus/item:text-foreground text-xs leading-snug transition-colors motion-reduce:transition-none">
                             {children}
                         </span>
                     </span>
