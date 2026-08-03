@@ -124,7 +124,7 @@ export function MenuBar({ navItems, languages }: { navItems: NavItem[]; language
                                     )
                                 )}
                                 <div className="mt-8">
-                                    <ToggleLanguage languages={languages} />
+                                    <ToggleLanguage languages={languages} variant="inline" />
                                 </div>
                             </div>
                         </SheetContent>
@@ -199,7 +199,7 @@ export function MenuBar({ navItems, languages }: { navItems: NavItem[]; language
                     {/* Right Section */}
                     <div className="flex items-center mx-1">
                         {/* Language Selector */}
-                        <ToggleLanguage languages={languages} />
+                        <ToggleLanguage languages={languages} variant="dropdown" />
                     </div>
                 </>
             )}
