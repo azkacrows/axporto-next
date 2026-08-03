@@ -24,6 +24,12 @@ import ToggleLanguage from '@/components/layouts/navbar/ToggleLanguage';
 
 const normalizePath = (path: string) => path.replace(/\/+$/, '') || '/';
 
+const revealClassName =
+    'animate-in fade-in-0 slide-in-from-bottom-2 duration-300 fill-mode-backwards motion-reduce:animate-none';
+
+const revealDelay = (index: number) =>
+    ({ '--tw-animation-delay': `${index * 40}ms` }) as React.CSSProperties;
+
 export function MobileNav({ navItems, languages }: { navItems: NavItem[]; languages: Language[] }) {
     const t = useTranslations('navBar');
     const pathname = usePathname();
@@ -69,7 +75,8 @@ export function MobileNav({ navItems, languages }: { navItems: NavItem[]; langua
                                     type="single"
                                     collapsible
                                     defaultValue={activeSection}
-                                    className="w-full"
+                                    className={`w-full ${revealClassName}`}
+                                    style={revealDelay(index)}
                                 >
                                     <AccordionItem value={item.label} className="border-b-0">
                                         <AccordionTrigger className="min-h-11 items-center gap-2 py-2 text-3xl font-light tracking-tight text-foreground/40 transition-colors cursor-pointer hover:no-underline hover:text-foreground data-[state=open]:text-foreground [&>svg]:size-5 [&>svg]:translate-y-0 [&>svg]:text-foreground/30">
@@ -106,7 +113,8 @@ export function MobileNav({ navItems, languages }: { navItems: NavItem[]; langua
                                     key={index}
                                     href={item.href || ''}
                                     aria-current={isActive(item.href) ? 'page' : undefined}
-                                    className={`flex min-h-11 items-center py-2 text-3xl font-light tracking-tight transition-colors focus:outline-none focus-visible:underline focus-visible:underline-offset-4 ${
+                                    style={revealDelay(index)}
+                                    className={`flex min-h-11 items-center py-2 text-3xl font-light tracking-tight transition-colors focus:outline-none focus-visible:underline focus-visible:underline-offset-4 ${revealClassName} ${
                                         isActive(item.href)
                                             ? 'text-foreground'
                                             : 'text-foreground/40 hover:text-foreground'
@@ -132,7 +140,10 @@ export function MobileNav({ navItems, languages }: { navItems: NavItem[]; langua
                             )
                         )}
                     </div>
-                    <div className="border-t border-foreground/15 px-4 pb-2">
+                    <div
+                        className={`border-t border-foreground/15 px-4 pb-2 ${revealClassName}`}
+                        style={revealDelay(navItems.length)}
+                    >
                         <ToggleLanguage
                             languages={languages}
                             variant="inline"
