@@ -252,10 +252,6 @@ export function generatePersonJsonLd(_locale: Locale) {
             'Web Performance',
             'UI/UX Design',
         ],
-        worksFor: {
-            '@type': 'Organization',
-            name: siteConfig.name,
-        },
     };
 }
 
@@ -273,9 +269,6 @@ export function generateWebsiteJsonLd(locale: Locale) {
         url: getCanonicalUrl(locale),
         description: siteConfig.description,
         inLanguage: getOpenGraphLocale(locale).replace('_', '-'),
-        isPartOf: {
-            '@id': `${siteConfig.url}#website`,
-        },
         about: {
             '@id': `${siteConfig.url}#person`,
         },
@@ -292,14 +285,6 @@ export function generateWebsiteJsonLd(locale: Locale) {
             '@id': `${siteConfig.url}#person`,
         },
         copyrightYear: new Date().getFullYear(),
-        potentialAction: {
-            '@type': 'SearchAction',
-            target: {
-                '@type': 'EntryPoint',
-                urlTemplate: `${siteConfig.url}/search?q={search_term_string}`,
-            },
-            'query-input': 'required name=search_term_string',
-        },
     };
 }
 
