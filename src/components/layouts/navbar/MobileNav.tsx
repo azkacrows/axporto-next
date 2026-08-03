@@ -21,6 +21,7 @@ import { Link, usePathname } from '@/i18n/routing';
 import type { Language } from '@/types/intl/i18n';
 import type { NavItem } from '@/types/layouts/navbar';
 import ToggleLanguage from '@/components/layouts/navbar/ToggleLanguage';
+import { handleSectionScroll } from '@/components/layouts/navbar/sectionScroll';
 
 const normalizePath = (path: string) => path.replace(/\/+$/, '') || '/';
 
@@ -121,18 +122,7 @@ export function MobileNav({ navItems, languages }: { navItems: NavItem[]; langua
                                     }`}
                                     onClick={(e) => {
                                         closeDrawer();
-                                        if (item.scroll && item.href?.startsWith('/#')) {
-                                            e.preventDefault();
-                                            const targetId = item.href.replace('/#', '');
-                                            const element = document.getElementById(targetId);
-                                            if (element) {
-                                                element.scrollIntoView({
-                                                    behavior: 'smooth',
-                                                });
-                                            } else {
-                                                window.location.href = item.href;
-                                            }
-                                        }
+                                        handleSectionScroll(e, item);
                                     }}
                                 >
                                     {item.label}

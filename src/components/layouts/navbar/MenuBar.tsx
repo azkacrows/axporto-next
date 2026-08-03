@@ -14,6 +14,7 @@ import type { Language } from '@/types/intl/i18n';
 import type { NavItem } from '@/types/layouts/navbar';
 import ToggleLanguage from '@/components/layouts/navbar/ToggleLanguage';
 import { MobileNav } from '@/components/layouts/navbar/MobileNav';
+import { handleSectionScroll } from '@/components/layouts/navbar/sectionScroll';
 
 export function MenuBar({ navItems, languages }: { navItems: NavItem[]; languages: Language[] }) {
     return (
@@ -50,21 +51,7 @@ export function MenuBar({ navItems, languages }: { navItems: NavItem[]; language
                                     >
                                         <Link
                                             href={item.href || '/'}
-                                            onClick={(e) => {
-                                                if (item.scroll && item.href?.startsWith('/#')) {
-                                                    e.preventDefault();
-                                                    const targetId = item.href.replace('/#', '');
-                                                    const element =
-                                                        document.getElementById(targetId);
-                                                    if (element) {
-                                                        element.scrollIntoView({
-                                                            behavior: 'smooth',
-                                                        });
-                                                    } else {
-                                                        window.location.href = item.href;
-                                                    }
-                                                }
-                                            }}
+                                            onClick={(e) => handleSectionScroll(e, item)}
                                         >
                                             {item.label}
                                         </Link>
