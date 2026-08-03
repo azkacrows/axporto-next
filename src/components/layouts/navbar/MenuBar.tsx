@@ -87,8 +87,8 @@ function ListItem({
                         className="bg-foreground mt-0.5 h-4 w-2 shrink-0 -skew-x-12 -translate-x-0.5 opacity-0 transition duration-200 group-hover/item:translate-x-0 group-hover/item:opacity-100 group-focus/item:translate-x-0 group-focus/item:opacity-100 motion-reduce:transition-none"
                     />
                     <span className="flex flex-col gap-1">
-                        <span className="text-sm leading-none font-medium">{title}</span>
-                        <span className="text-muted-foreground group-hover/item:text-foreground group-focus/item:text-foreground text-xs leading-snug transition-colors motion-reduce:transition-none">
+                        <span className="text-base leading-none font-medium">{title}</span>
+                        <span className="text-muted-foreground group-hover/item:text-foreground group-focus/item:text-foreground text-sm leading-snug transition-colors motion-reduce:transition-none">
                             {children}
                         </span>
                     </span>
