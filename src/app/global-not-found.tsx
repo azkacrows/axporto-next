@@ -51,8 +51,8 @@ export default function GlobalNotFound() {
                                     404 — Page Not Found
                                 </h1>
                                 <p className="text-white/70 leading-relaxed text-[clamp(1.125rem,2vw,1.375rem)] text-center">
-                                    The page you're looking for seems to have wandered off into the
-                                    digital void. Let's get you back on track.
+                                    The page you’re looking for seems to have wandered off into the
+                                    digital void. Let’s get you back on track.
                                 </p>
                             </div>
 
