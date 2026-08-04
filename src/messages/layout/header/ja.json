@@ -1,5 +1,7 @@
 {
     "navBar": {
+        "menuTitle": "メニュー",
+        "menuDescription": "ページを移動したり、サイトの言語を変更できます。",
         "works": {
             "label": "ポートフォリオ",
             "children": [

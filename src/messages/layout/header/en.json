@@ -1,5 +1,7 @@
 {
     "navBar": {
+        "menuTitle": "Menu",
+        "menuDescription": "Browse pages and change the site language.",
         "works": {
             "label": "Portfolio",
             "children": [
