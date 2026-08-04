@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { useMediaQuery } from '@/hooks';
 import CertificatesCard from '@/features/certificates/components/CertificatesCard';
 import { Button } from '@/components/ui';
@@ -30,7 +30,7 @@ const parseDate = (dateStr: string): Date => {
 function CertificatesComponents({ certificateList }: Props) {
     const t = useTranslations('certificatesPage');
     const { isMobile } = useMediaQuery();
-    const [visibleCount, setVisibleCount] = useState(5);
+    const [pagesShown, setPagesShown] = useState(1);
     const [category, setCategory] = useState<FilterCategory>('all');
     const [dateSort, setDateSort] = useState<DateSort>('newest');
     const getCertThumbnail = (fileId?: string) =>
@@ -68,16 +68,18 @@ function CertificatesComponents({ certificateList }: Props) {
         });
     }, [category, dateSort, certificateGroups]);
 
+    const pageSize = isMobile ? 3 : 5;
+    const visibleCount = pageSize * pagesShown;
     const visibleCertificates = filteredCertificates.slice(0, visibleCount);
     const hasMore = visibleCount < filteredCertificates.length;
 
-    useEffect(() => {
-        setVisibleCount(isMobile ? 3 : 5);
-    }, [category, isMobile]);
-
     const handleLoadMore = () => {
-        const increment = isMobile ? 3 : 5;
-        setVisibleCount((prev) => Math.min(prev + increment, filteredCertificates.length));
+        setPagesShown((prev) => prev + 1);
+    };
+
+    const handleCategoryChange = (value: string) => {
+        setCategory(value as FilterCategory);
+        setPagesShown(1);
     };
 
     const getCardVariant = (index: number): 'top' | 'bottom' => {
@@ -107,7 +109,7 @@ function CertificatesComponents({ certificateList }: Props) {
                     {/* Category Filter */}
                     <Select
                         value={category}
-                        onValueChange={(value) => setCategory(value as FilterCategory)}
+                        onValueChange={handleCategoryChange}
                     >
                         <SelectTrigger aria-label="Filter certificates">
                             <SelectValue placeholder={t('select.category.all')} />

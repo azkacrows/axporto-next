@@ -1,4 +1,4 @@
-import type { Locale } from '@/types';
+import { defaultLocale, type Locale } from '@/types';
 
 /**
  * Site metadata configuration
@@ -10,29 +10,46 @@ export const siteConfig = {
     name: 'Muhammad Jamal Luthfi',
     applicationName: 'Jamal Portfolio',
     description:
-        'Frontend Developer specializing in responsive, high-performance web applications. Building seamless user experiences with React, Next.js, and modern web technologies.',
+        'Fullstack developer based in Jombang, Indonesia. Building fast, accessible web experiences with React, Next.js, TypeScript and Vue.',
     url: 'https://axell.my.id',
     author: {
         name: 'Muhammad Jamal Luthfi',
         email: 'jamal.luthfi121@gmail.com',
         url: 'https://axell.my.id',
-        jobTitle: 'Frontend Developer',
-        image: '/assets/profile.png',
+        jobTitle: 'Fullstack Developer',
+        image: {
+            url: '/assets/Profile.png',
+            width: 325,
+            height: 378,
+        },
     },
     keywords: [
         'Muhammad Jamal Luthfi',
         'Jamal Luthfi',
+        'fullstack developer',
         'frontend developer',
         'web development',
         'react developer',
         'next.js developer',
+        'vue developer',
+        'nuxt',
         'typescript',
-        'portfolio',
-        'responsive design',
-        'ui/ux design',
         'javascript',
+        'node.js',
+        'golang',
+        'php',
+        'mysql',
         'tailwind css',
+        'responsive design',
         'web performance',
+        'manual testing',
+        'playwright',
+        'cypress',
+        'portfolio',
+        'jombang',
+        'east java',
+        'indonesia',
+        'remote developer',
     ],
     creator: 'Muhammad Jamal Luthfi',
     publisher: 'Muhammad Jamal Luthfi',
@@ -47,12 +64,14 @@ export const socialLinks = {
     email: 'jamal.luthfi121@gmail.com',
 } as const;
 
+const defaultOgImage = '/og-images/ogp-en.png';
+
 export const openGraphConfig = {
     type: 'website',
     siteName: siteConfig.name,
     locale: 'en_US',
     images: {
-        default: '/og-images/ogp-en.svg',
+        default: defaultOgImage,
         width: 1200,
         height: 630,
         alt: siteConfig.description,
@@ -89,20 +108,20 @@ export const verificationConfig = {
  * Locale-specific OpenGraph image paths
  */
 export const localeOgImages: Record<Locale, string> = {
-    en: '/og-images/ogp-en.svg',
-    id: '/og-images/ogp-id.svg',
-    ja: '/og-images/ogp-ja.svg',
+    en: defaultOgImage,
+    id: defaultOgImage,
+    ja: defaultOgImage,
 };
 
 /**
  * Locale-specific alternate URLs
  */
-export function getAlternateUrls(path: string = ''): Record<Locale, string> {
-    const baseUrl = siteConfig.url;
+export function getAlternateUrls(path: string = ''): Record<Locale | 'x-default', string> {
     return {
-        en: `${baseUrl}/en${path}`,
-        id: `${baseUrl}/id${path}`,
-        ja: `${baseUrl}/ja${path}`,
+        en: getCanonicalUrl('en', path),
+        id: getCanonicalUrl('id', path),
+        ja: getCanonicalUrl('ja', path),
+        'x-default': getCanonicalUrl(defaultLocale, path),
     };
 }
 
@@ -110,7 +129,7 @@ export function getAlternateUrls(path: string = ''): Record<Locale, string> {
  * Get canonical URL for a given path and locale
  */
 export function getCanonicalUrl(locale: Locale, path: string = ''): string {
-    return `${siteConfig.url}/${locale}${path}`;
+    return `${siteConfig.url}/${locale}${path}/`;
 }
 
 /**
@@ -130,20 +149,20 @@ export const structuredDataConfig = {
  */
 export const iconsConfig = {
     icon: [
-        { url: '/assets/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
-        { url: '/assets/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+        { url: '/assets/icons/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+        { url: '/assets/icons/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
     ],
-    apple: [{ url: '/assets/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
+    apple: [{ url: '/assets/icons/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
     other: [
         {
             rel: 'android-chrome',
-            url: '/assets/android-chrome-192x192.png',
+            url: '/assets/icons/android-chrome-192x192.png',
             sizes: '192x192',
             type: 'image/png',
         },
         {
             rel: 'android-chrome',
-            url: '/assets/android-chrome-512x512.png',
+            url: '/assets/icons/android-chrome-512x512.png',
             sizes: '512x512',
             type: 'image/png',
         },

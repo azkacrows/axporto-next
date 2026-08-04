@@ -27,7 +27,7 @@ export async function generateLayoutMetadata(locale: Locale): Promise<Metadata> 
     return {
         metadataBase: new URL(siteConfig.url),
         title: {
-            default: `${siteConfig.author.name} - ${siteConfig.author.jobTitle}`,
+            default: messages.title,
             template: `%s | ${siteConfig.author.name}`,
         },
         description: messages.description,
@@ -55,7 +55,7 @@ export async function generateLayoutMetadata(locale: Locale): Promise<Metadata> 
                     width: openGraphConfig.images.width,
                     height: openGraphConfig.images.height,
                     alt: messages.ogImageAlt,
-                    type: 'image/svg+xml',
+                    type: 'image/png',
                 },
             ],
         },
@@ -239,23 +239,23 @@ export function generatePersonJsonLd(_locale: Locale) {
         description: siteConfig.description,
         image: {
             '@type': 'ImageObject',
-            url: `${siteConfig.url}${siteConfig.author.image}`,
-            width: 512,
-            height: 512,
+            url: `${siteConfig.url}${siteConfig.author.image.url}`,
+            width: siteConfig.author.image.width,
+            height: siteConfig.author.image.height,
         },
         sameAs: [socialLinks.github, socialLinks.linkedin, socialLinks.twitter],
         knowsAbout: [
+            'Fullstack Development',
             'Frontend Development',
             'React',
             'Next.js',
+            'Vue.js',
             'TypeScript',
+            'Node.js',
             'Web Performance',
+            'Software Testing',
             'UI/UX Design',
         ],
-        worksFor: {
-            '@type': 'Organization',
-            name: siteConfig.name,
-        },
     };
 }
 
@@ -273,9 +273,6 @@ export function generateWebsiteJsonLd(locale: Locale) {
         url: getCanonicalUrl(locale),
         description: siteConfig.description,
         inLanguage: getOpenGraphLocale(locale).replace('_', '-'),
-        isPartOf: {
-            '@id': `${siteConfig.url}#website`,
-        },
         about: {
             '@id': `${siteConfig.url}#person`,
         },
@@ -292,14 +289,6 @@ export function generateWebsiteJsonLd(locale: Locale) {
             '@id': `${siteConfig.url}#person`,
         },
         copyrightYear: new Date().getFullYear(),
-        potentialAction: {
-            '@type': 'SearchAction',
-            target: {
-                '@type': 'EntryPoint',
-                urlTemplate: `${siteConfig.url}/search?q={search_term_string}`,
-            },
-            'query-input': 'required name=search_term_string',
-        },
     };
 }
 

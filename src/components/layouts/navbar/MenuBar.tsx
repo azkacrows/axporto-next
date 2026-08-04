@@ -21,7 +21,7 @@ export function MenuBar({ navItems, languages }: { navItems: NavItem[]; language
         <>
             <MobileNav navItems={navItems} languages={languages} />
             <div className="hidden md:flex">
-                <NavigationMenu>
+                <NavigationMenu viewport={false}>
                     <NavigationMenuList>
                         {navItems.map((item, index) =>
                             item.children ? (
@@ -29,8 +29,8 @@ export function MenuBar({ navItems, languages }: { navItems: NavItem[]; language
                                     <NavigationMenuTrigger className="cursor-pointer hover:underline hover:underline-offset-4 active:underline active:underline-offset-4 focus:underline focus:underline-offset-4 data-[state=open]:underline data-[state=open]:underline-offset-4 font-normal hover:bg-background focus:bg-background data-[state=open]:bg-background data-[state=open]:hover:bg-background data-[state=open]:focus:bg-background">
                                         {item.label}
                                     </NavigationMenuTrigger>
-                                    <NavigationMenuContent>
-                                        <NavigationMenuList className="grid w-lg gap-1 grid-cols-2">
+                                    <NavigationMenuContent className="bg-background! border-foreground/20 left-1/2 z-50 -translate-x-1/2">
+                                        <NavigationMenuList className="grid w-xl max-w-[calc(100vw-2rem)] gap-1 grid-cols-3 lg:w-2xl">
                                             {item.children.map((child, childIndex) => (
                                                 <ListItem
                                                     key={childIndex}
@@ -77,12 +77,21 @@ function ListItem({
 }: React.ComponentPropsWithoutRef<'li'> & { href: string }) {
     return (
         <li {...props}>
-            <NavigationMenuLink className="hover:bg-background focus:bg-background" asChild>
+            <NavigationMenuLink
+                className="group/item flex-row items-start gap-2 hover:bg-transparent focus:bg-transparent"
+                asChild
+            >
                 <Link href={href}>
-                    <div className="text-sm leading-none font-medium">{title}</div>
-                    <p className="text-muted-foreground line-clamp-2 text-sm leading-snug">
-                        {children}
-                    </p>
+                    <span
+                        aria-hidden="true"
+                        className="bg-foreground mt-0.5 h-4 w-2 shrink-0 -skew-x-12 -translate-x-0.5 opacity-0 transition duration-200 group-hover/item:translate-x-0 group-hover/item:opacity-100 group-focus/item:translate-x-0 group-focus/item:opacity-100 motion-reduce:transition-none"
+                    />
+                    <span className="flex flex-col gap-1">
+                        <span className="text-base leading-none font-medium">{title}</span>
+                        <span className="text-muted-foreground group-hover/item:text-foreground group-focus/item:text-foreground text-sm leading-snug transition-colors motion-reduce:transition-none">
+                            {children}
+                        </span>
+                    </span>
                 </Link>
             </NavigationMenuLink>
         </li>

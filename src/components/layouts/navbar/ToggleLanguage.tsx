@@ -71,17 +71,24 @@ const ToggleLanguage = ({ languages, variant, onSelect }: ToggleLanguageProps) =
                             </span>
                         </Button>
                     </DropdownMenuTrigger>
-                    <DropdownMenuContent align="end">
+                    <DropdownMenuContent
+                        align="end"
+                        className="bg-background border-foreground/20"
+                    >
                         {languages.map((lang) => (
                             <DropdownMenuItem
                                 key={lang.code}
                                 onClick={() => handleSelect(lang.code)}
-                                className="cursor-pointer hover:bg-background transition-colors focus:bg-background data-[state=open]:bg-background data-[state=open]:hover:bg-background data-[state=open]:focus:bg-background"
+                                className="group/lang cursor-pointer hover:bg-transparent focus:bg-transparent"
                             >
+                                <span
+                                    aria-hidden="true"
+                                    className="bg-foreground h-4 w-2 shrink-0 -skew-x-12 -translate-x-0.5 opacity-0 transition duration-200 group-hover/lang:translate-x-0 group-hover/lang:opacity-100 group-focus/lang:translate-x-0 group-focus/lang:opacity-100 motion-reduce:transition-none"
+                                />
                                 <div className="w-6 text-sm leading-none font-medium">
                                     {lang.name}
                                 </div>
-                                <p className="text-muted-foreground line-clamp-2 text-sm leading-snug">
+                                <p className="text-muted-foreground group-hover/lang:text-foreground group-focus/lang:text-foreground line-clamp-2 text-sm leading-snug transition-colors motion-reduce:transition-none">
                                     {lang.desc}
                                 </p>
                             </DropdownMenuItem>

@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { useMediaQuery } from '@/hooks';
 import { Button } from '@/components/ui';
 import { Icon } from '@iconify/react';
@@ -31,10 +31,10 @@ interface ProjectsComponentsProps {
     projects: Project[];
 }
 
-export default function projectcomponents({ projects }: ProjectsComponentsProps) {
+export default function ProjectsComponents({ projects }: ProjectsComponentsProps) {
     const t = useTranslations('ProjectsPage');
     const { isMobile } = useMediaQuery();
-    const [visibleCount, setVisibleCount] = useState(8);
+    const [pagesShown, setPagesShown] = useState(1);
     const [dateSort, setDateSort] = useState<DateSort>('newest');
 
     const sortedProjects = useMemo(
@@ -52,6 +52,9 @@ export default function projectcomponents({ projects }: ProjectsComponentsProps)
         [projects, dateSort]
     );
 
+    const pageSize = isMobile ? 4 : 8;
+    const visibleCount = pageSize * pagesShown;
+
     const visibleProjects = useMemo(
         () => sortedProjects.slice(0, visibleCount),
         [sortedProjects, visibleCount]
@@ -59,13 +62,8 @@ export default function projectcomponents({ projects }: ProjectsComponentsProps)
 
     const hasMore = visibleCount < sortedProjects.length;
 
-    useEffect(() => {
-        setVisibleCount(isMobile ? 4 : 8);
-    }, [isMobile]);
-
     const handleLoadMore = () => {
-        const increment = isMobile ? 4 : 8;
-        setVisibleCount((prev) => prev + increment);
+        setPagesShown((prev) => prev + 1);
     };
 
     return (
