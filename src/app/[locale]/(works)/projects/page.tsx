@@ -1,4 +1,4 @@
-import ProjectsComponents from '@/features/projects/components/projectcomponents';
+import ProjectsComponents from '@/features/projects/components/ProjectsComponents';
 import { generateProjectsMetadata } from '@/lib/metadata';
 import type { PageProps, Locale } from '@/types';
 import type { Metadata } from 'next';
