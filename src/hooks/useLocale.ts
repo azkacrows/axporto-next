@@ -17,13 +17,6 @@ export function useLocale() {
         });
     };
 
-    const getLocalizedPath = (path: string, targetLocale?: Locale) => {
-        const localeToUse = targetLocale || locale;
-        const cleanPath = path.startsWith('/') ? path : `/${path}`;
-        // next-intl will handle adding the locale prefix
-        return `/${localeToUse}${cleanPath}`;
-    };
-
     const getCurrentPath = () => {
         // pathname from next-intl already excludes the locale
         return pathname;
@@ -32,7 +25,6 @@ export function useLocale() {
     return {
         locale,
         switchLocale,
-        getLocalizedPath,
         getCurrentPath,
         isPending,
     };

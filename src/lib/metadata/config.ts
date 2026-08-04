@@ -129,7 +129,8 @@ export function getAlternateUrls(path: string = ''): Record<Locale | 'x-default'
  * Get canonical URL for a given path and locale
  */
 export function getCanonicalUrl(locale: Locale, path: string = ''): string {
-    return `${siteConfig.url}/${locale}${path}/`;
+    const prefix = locale === defaultLocale ? '' : `/${locale}`;
+    return `${siteConfig.url}${prefix}${path}/`;
 }
 
 /**

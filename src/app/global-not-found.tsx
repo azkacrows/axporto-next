@@ -2,6 +2,7 @@ import { generateLayoutMetadata } from '@/lib/metadata';
 import { viewport } from '@/lib/metadata';
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
+import Link from 'next/link';
 import { Button } from '@/components/ui';
 import { defaultLocale } from '@/types';
 import './styles/globals.css';
@@ -61,7 +62,7 @@ export default function GlobalNotFound() {
                                     asChild
                                     className="inline-flex items-center justify-center gap-3 px-8 py-4 bg-foreground text-background font-semibold text-md rounded-md transition-all duration-200 hover:scale-[1.02] hover:shadow-[0_0_0_4px_rgba(255,255,255,0.2)] active:scale-[0.98] motion-reduce:transition-none motion-reduce:hover:scale-100 motion-reduce:active:scale-100 min-h-14"
                                 >
-                                    <a href={`/${defaultLocale}`}>Back Home</a>
+                                    <Link href="/">Back Home</Link>
                                 </Button>
                             </div>
                         </div>

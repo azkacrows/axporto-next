@@ -5,7 +5,7 @@ import { locales, defaultLocale } from '@/types/intl/i18n';
 export const routing = defineRouting({
     locales,
     defaultLocale,
-    localePrefix: 'always',
+    localePrefix: 'as-needed',
 });
 
 export const { Link, redirect, usePathname, useRouter, getPathname } = createNavigation(routing);
