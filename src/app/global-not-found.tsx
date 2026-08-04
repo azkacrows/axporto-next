@@ -43,7 +43,7 @@ const inter = Inter({
 export default function GlobalNotFound() {
     return (
         <html lang="en" className={inter.variable} suppressHydrationWarning>
-            <body>
+            <body suppressHydrationWarning>
                 <div className="min-h-screen bg-background text-foreground flex items-center justify-center px-6 md:px-12">
                     <div className="w-full max-w-300 py-12 flex flex-col items-center">
                         <div className="flex flex-col space-y-6 lg:space-y-8 max-w-122.5">
